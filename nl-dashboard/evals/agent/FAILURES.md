@@ -2,7 +2,7 @@
 
 Every miss in the runs was read by a person. This page lists each kind of failure: what happened, what the model
 actually said (on the synthetic data), the cause, and what changed. Run names are the pages in [`runs/`](runs/), listed
-in [RESULTS.md](RESULTS.md#run-history).
+in [RESULTS.md](RESULTS.md).
 
 **In short.**
 - After the hand check, no run of the core questions had a wrong number stated as fact. In the later definitions
@@ -332,7 +332,7 @@ dashboard check missed.
 answered `applied: true` and put the ward bar on the next row down, still at full width. That isn't a move with no
 effect, so §11's new error doesn't fire. Haiku then worked it out by trial and error, sending the pie in the LGA row
 to the bottom: 9 to 22 tool calls per turn, 15 seconds median, against 1 to 4 calls for most edits
-([RESULTS.md](RESULTS.md#dashboard-edits-tool-calls-and-time)).
+([RESULTS.md](DETAILS.md#dashboard-edits-tool-calls-and-time)).
 
 **2. Other charts changed.** Once the pie left the LGA row, packing widened the zero-dose pie and the
 planned-vs-actual line from half to full width and swapped their order, in five of six turns. In two turns Haiku
@@ -370,7 +370,7 @@ and ended on a refusal message with the dashboard scrambled.
 
 **Second round of fixes** ([lenspack#25](https://github.com/theflywheel/lenspack/pull/25);
 [run](runs/2026-11-23T06-31-41.md), **6/6** as run, 5/6 under the
-[second scoring change](RESULTS.md#when-the-scoring-rules-tightened)):
+[second scoring change](DETAILS.md#when-the-scoring-rules-tightened)):
 - a resize in a full row narrows the other charts in that row, or refuses, and never pushes one off the row;
 - notes name row changes, and say when a row is full and no resize is needed;
 - a turn that reaches the step limit ends with a description of the dashboard;
