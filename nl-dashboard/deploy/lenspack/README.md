@@ -12,5 +12,5 @@ and how to talk about them (Lenspack calls this vocabulary a *pack*).
 
 Compose picks one with `LENSPACK_CONFIG` in `.env`; Kubernetes mounts it from a ConfigMap
 ([`../k8s/README.md`](../k8s/README.md)). Every key is explained in Lenspack's
-[config reference](https://github.com/theflywheel/lenspack/blob/a3656a295a1474b04a486469ef7aeaebd1093e8b/docs/reference/config.md),
+[config reference](https://github.com/theflywheel/lenspack/blob/910588fb4c50ac21b3bb64d560592c125843b0b9/docs/reference/config.md),
 at the pinned version. What is ours and what is Lenspack's: [where things live](../../README.md#where-things-live).
