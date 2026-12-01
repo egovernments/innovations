@@ -13,7 +13,8 @@ as a ceiling.
 | [QUESTIONS.md](QUESTIONS.md) | every question, with what counts as right |
 | [DESIGN.md](DESIGN.md) | how truth is computed, how answers are scored, the harness, the limits |
 | [DEFINITIONS.md](DEFINITIONS.md) | terms with more than one reading, each reading's value, and what eGov needs to decide |
-| [RESULTS.md](RESULTS.md) | results by model, configuration, question group and language; cost; every run |
+| [RESULTS.md](RESULTS.md) | every run, newest first, in one table |
+| [DETAILS.md](DETAILS.md) | breakdowns by model, configuration, question group and language; cost and speed; caveats; scoring changes |
 | [FAILURES.md](FAILURES.md) | each kind of failure, with what the model said, the cause and the fix |
 | [REAL-DATA.md](REAL-DATA.md) | Haiku vs Sonnet vs Opus on a real campaign: accuracy, cost, time, the reviewer's effect, and why answers failed |
 
