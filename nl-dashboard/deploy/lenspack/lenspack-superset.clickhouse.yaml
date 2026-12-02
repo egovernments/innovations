@@ -18,6 +18,13 @@ hostPolicy: superset
 state: /data/superset-boards.json
 budget: { usdPerDay: 15, usdPerUserPerDay: 10 }
 
+# A development deployment: every feature on, including the three that are off by default. Chat tabs and the
+# playground need a dashboard that already has tabs; the daily review spends up to the cap in its settings.
+features:
+  chatTabs: true
+  playground: true
+  review.daily: true
+
 overlay:
   pack: hcm_clickhouse
   entities: { ni_coverage: coverage, ni_status: coverage_status, ni_visits: visit, ni_members: member, ni_missed: missed, ni_team_stock: stock, ni_facilities: facility, ni_referrals: referral }
