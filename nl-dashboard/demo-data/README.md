@@ -8,7 +8,7 @@ Ours, specific to HCM: how HCM campaign data gets into Superset so the chat has 
 | [`sample-data/`](sample-data/) | Loads three HCM indices (tasks, households, stock) from Elasticsearch into Postgres, with no IDs or coordinates |
 
 `setup.mts` runs inside the Lenspack image and uses its Superset API client
-([`client.ts`](https://github.com/theflywheel/lenspack/blob/e7a5d128b8e0a8e6aa6904856eb95b05cb49649d/packages/hosts/superset/src/client.ts)
+([`client.ts`](https://github.com/theflywheel/lenspack/blob/9aaea296f9d6d9ae32dc70f7f778af9a8f9cca45/packages/hosts/superset/src/client.ts)
 at the pinned version), so it needs no install of its own. How the ClickHouse tables it reads are built from HCM's
 records: [`../docs/ANALYTICS-PIPELINE.md`](../docs/ANALYTICS-PIPELINE.md). The datasets and dashboards it makes are
 described in the [main README](../README.md#data).
